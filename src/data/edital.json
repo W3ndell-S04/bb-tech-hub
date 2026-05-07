@@ -1,0 +1,82 @@
+{
+  "CONHECIMENTOS BÁSICOS": [
+    {
+      "materia": "Língua Portuguesa",
+      "topicos": [
+        { "id": "pt-1", "titulo": "Compreensão de textos", "link": "https://www.youtube.com/live/7afgXZIiF0Y?si=ZpFdE6b17xmV0wPd" },
+        { "id": "pt-2", "titulo": "Ortografia oficial", "link": "https://www.youtube.com/live/vY7M7E2w5u0?si=vsbaX-Rj3aOFB1gq" },
+        { "id": "pt-3", "titulo": "Classe de palavras", "link": "https://www.youtube.com/live/9YkDvBjrsfA?si=sPCIR_cD3qAP_fvM" },
+        { "id": "pt-4", "titulo": "Crase", "link": "https://www.youtube.com/live/xE3bFnBmZd4?si=FIYKX2Nb1L_QjEDQ" },
+        { "id": "pt-5", "titulo": "Sintaxe da oração e do período", "link": "https://youtu.be/AUzC3qiMD14?si=Rdanv0lqEaJSSLtx" },
+        { "id": "pt-6", "titulo": "Pontuação", "link": "https://www.youtube.com/live/vY7M7E2w5u0?si=2axDJskWBSRYdBJh" },
+        { "id": "pt-7", "titulo": "Concordância verbal e nominal", "link": "https://www.youtube.com/live/wtHG_4Wy1Vg?si=F2CgFYObdl_JpBKp" },
+        { "id": "pt-8", "titulo": "Regência verbal e nominal", "link": "https://youtu.be/hA4ip53JcK8?si=51tll4w4yiQXTyej" },
+        { "id": "pt-9", "titulo": "Colocação pronominal", "link": "https://youtu.be/baP8RkBYRNw?si=Aa79_GjtUfy92wfS" }
+      ]
+    },
+    {
+      "materia": "Inglês",
+      "topicos": [
+        { "id": "ing-1", "titulo": "Compreensão de textos", "link": "https://www.youtube.com/live/_rpSQKnlYxk?si=huUckHi6n168gRRu" }
+      ]
+    },
+    {
+      "materia": "Matemática",
+      "topicos": [
+        { "id": "mat-1", "titulo": "Números inteiros, racionais e reais", "link": "https://www.youtube.com/live/Ht2cFvNdxi0?si=d6-nwP7OLePL43xS" },
+        { "id": "mat-2", "titulo": "Sistema legal de medidas", "link": "https://youtu.be/Y7XfqOpbg5c?si=rR-OftWVLce-Jglz" },
+        { "id": "mat-3", "titulo": "Porcentagem e Regra de 3", "link": "https://youtu.be/azedx0uou64?si=Cdq8y1CFK65UOsxO" },
+        { "id": "mat-4", "titulo": "Lógica proposicional", "link": "https://www.youtube.com/live/jFcgqHXvjaA?si=eYcHZznyAkLNLSAV" },
+        { "id": "mat-5", "titulo": "Conjuntos", "link": "https://www.youtube.com/live/a6-DK1nItX0?si=SzsMRYNistM7owY1" },
+        { "id": "mat-6", "titulo": "Funções e Relações", "link": "https://www.youtube.com/live/ELPm7F50l-Q?si=eGN9NqoV9AgsX1CJ" },
+        { "id": "mat-7", "titulo": "Matrizes", "link": "https://youtu.be/HNpSOOhtqkA?si=JPKStMvylO_fhhYz" },
+        { "id": "mat-8", "titulo": "Determinantes", "link": "https://youtu.be/iXUGadXsBd0?si=26i1xHf5tGjkh5bD" },
+        { "id": "mat-9", "titulo": "Sistemas lineares", "link": "https://www.youtube.com/live/uM9WcjqU7mE?si=_lvaJ1xZMpdn1ebn" },
+        { "id": "mat-10", "titulo": "Sequências PA/PG", "link": "https://youtu.be/poyvpdAC4xI?si=9w9fK3z2FI8CDBCV" }
+      ]
+    },
+    {
+      "materia": "Atualidades do Mercado Financeiro",
+      "topicos": [
+        { "id": "amf-1", "titulo": "Bancos na Era Digital", "link": "https://youtu.be/IkBEqH7XqMw?si=nPA3GFAE5bR8RSew" },
+        { "id": "amf-2", "titulo": "Internet e Mobile Banking", "link": "https://youtu.be/91Q649deToQ?si=Wt8DOh49JBGQypps" },
+        { "id": "amf-3", "titulo": "Open Banking", "link": "https://youtu.be/tcSPIj0Wc-o?si=17NBkDNhlKKd-PuU" },
+        { "id": "amf-4", "titulo": "Fintechs e Big Techs", "link": "https://youtu.be/1t5VyW9zTLo?si=kxiGBSYXDVPGfYQ_" },
+        { "id": "amf-5", "titulo": "Shadow Banking", "link": "https://youtu.be/vwwWQj31rEQ?si=bskOtVAyjMG0P4p-" },
+        { "id": "amf-6", "titulo": "Blockchain e Criptoativos", "link": "https://youtu.be/_ks7BjPadzY?si=SI_bKEFSbwkIj1g0" },
+        { "id": "amf-7", "titulo": "PIX e Pagamentos Instantâneos", "link": "https://youtu.be/sEo_ZCBun9c?si=wPOjgiiXhq7jecno" }
+      ]
+    }
+  ],
+  "CONHECIMENTOS ESPECÍFICOS": [
+    {
+      "materia": "Tecnologia da Informação",
+      "topicos": [
+        { "id": "ti-1", "titulo": "Machine Learning", "link": "#" },
+        { "id": "ti-2", "titulo": "Bancos NoSQL", "link": "#" },
+        { "id": "ti-3", "titulo": "SQL / PostgreSQL", "link": "#" },
+        { "id": "ti-4", "titulo": "Python (Data Science)", "link": "#" },
+        { "id": "ti-5", "titulo": "Estrutura de dados e algoritmos", "link": "#" }
+      ]
+    },
+    {
+        "materia": "Probabilidade e Estatística",
+        "topicos": [
+          { "id": "est-1", "titulo": "Tendência Central", "link": "#" },
+          { "id": "est-2", "titulo": "Bayes e Condicional", "link": "#" },
+          { "id": "est-3", "titulo": "Binomial e Normal", "link": "#" }
+        ]
+    },
+    {
+      "materia": "Conhecimentos Bancários",
+      "topicos": [
+        { "id": "cb-1", "titulo": "SFN", "link": "https://www.youtube.com/watch?v=IunywLoG4qc" },
+        { "id": "cb-2", "titulo": "Política Monetária", "link": "https://www.youtube.com/watch?v=GtdIPGNgzkY" },
+        { "id": "cb-3", "titulo": "Mercado de Câmbio", "link": "https://youtu.be/glmvLjC-2lQ" },
+        { "id": "cb-4", "titulo": "Lavagem de Dinheiro", "link": "https://youtu.be/0OFHkBohwSs" },
+        { "id": "cb-5", "titulo": "LGPD", "link": "https://www.youtube.com/live/C_147jYoIhA" },
+        { "id": "cb-6", "titulo": "Segurança Cibernética", "link": "https://youtu.be/F4PdXIBA6FU" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "name": "BB Tech Hub",
+  "description": "Dashboard de estudos para o concurso de TI do Banco do Brasil com cronômetro, modo Pomodoro, progresso em tempo real e backup.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
